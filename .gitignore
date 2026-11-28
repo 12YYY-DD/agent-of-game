@@ -1,0 +1,68 @@
+# =====================================================================
+# Real Game Screenshots & Private Datasets (contains player UID)
+# =====================================================================
+/picture/
+/picture_*/
+/daily_inbox/
+/*_inbox/
+/game_screenshots/
+/screenshots/
+/holdout/
+/*_holdout/
+崩坏：星穹铁道*.png
+StarRail*.png
+
+# =====================================================================
+# Generated Benchmarks, Traces, Annotated Images & Trained Checkpoints
+# =====================================================================
+/artifacts/
+
+# =====================================================================
+# Model Weights & Local Inference Binaries
+# =====================================================================
+*.gguf
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+/models/
+llama-server*
+
+# =====================================================================
+# Python / Conda / Testing / Packaging
+# =====================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.conda/
+
+# =====================================================================
+# Secrets, Logs, Scratch & Editor / OS Metadata
+# =====================================================================
+.env
+.env.*
+*.log
+/tmp/
+/temp/
+/scratch/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
